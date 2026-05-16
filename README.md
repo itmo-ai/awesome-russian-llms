@@ -49,3 +49,19 @@
 |                                        | RuBIN                                           |https://lrec2026.info/list-of-accepted-papers/| Бенчмарк для оценки культурно-специфичных знаний и понимания русского контекста у LLM<br/>date release: 2026<br/>last update: -                                                                         |
 |                                        | NEREL                                           |https://github.com/nerel-ds/nerel| Русскоязычный датасет для задач извлечения информации: распознавание вложенных именованныз сущностей6 извлечение событий<br/>date release: 2021<br/>last update: 2023                                   |
 |                                        | NEREL-bench                                     |https://huggingface.co/datasets/bond005/NEREL_bench| Русскоязычный бенчмарк для оценки LLM в задачах построения графа знаний<br/>date release: 2026<br/>last update: -                                                                                       |
+![График скачиваний моделей](assets/model_downloading_scatter.png)
+## Источники данных
+
+Данные о дате публикации репозитория и количестве скачиваний за всё время были получены из следующих Hugging Face-репозиториев:
+
+1. GigaChat 10B — https://huggingface.co/ai-sage/GigaChat3-10B-A1.8B
+2. GigaChat 702B — https://huggingface.co/ai-sage/GigaChat3-702B-A36B-preview
+3. T-Lite 1.0 — https://huggingface.co/t-tech/T-lite-it-1.0
+4. T-Pro 1.0 — https://huggingface.co/t-tech/T-pro-it-1.0
+5. T-Pro 2.0 — https://huggingface.co/t-tech/T-pro-it-2.0
+6. Cotype Nano — https://huggingface.co/MTSAIR/Cotype-Nano
+7. A-vibe — https://huggingface.co/AvitoTech/avibe
+8. MetalGPT-1 — https://huggingface.co/nn-tech/MetalGPT-1
+9. Meno Tiny — https://huggingface.co/bond005/meno-tiny-0.1
+10. Vikhr 7B — https://huggingface.co/Vikhrmodels/Vikhr-7B-instruct_0.4
+11. Zero-Mistral 24B — https://huggingface.co/ZeroAgency/Zero-Mistral-24B
