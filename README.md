@@ -47,10 +47,20 @@
 | SBER                                   | POLLUX                                          |https://arxiv.org/abs/2505.24616| Open-source бенчмарк для генеративных способностей LLM на русском 35 типов задач<br/>date release: 2025<br/>last update: 2025                                                                           |
 | SBER                                   | RuMedBench                                      |https://arxiv.org/abs/2201.06499| Открытый русскоязычный медицинский benchmark для оценки моделей на задачах понимания медицинского текста<br/>date release: 2022<br/>last update: 2022                                                   |
 |                                        | RuBIN                                           |https://lrec2026.info/list-of-accepted-papers/| Бенчмарк для оценки культурно-специфичных знаний и понимания русского контекста у LLM<br/>date release: 2026<br/>last update: -                                                                         |
-|                                        | NEREL                                           |https://github.com/nerel-ds/nerel| Русскоязычный датасет для задач извлечения информации: распознавание вложенных именованныз сущностей6 извлечение событий<br/>date release: 2021<br/>last update: 2023                                   |
+|                                        | NEREL                                           |https://github.com/nerel-ds/nerel| Русскоязычный датасет для задач извлечения информации: распознавание вложенных именованныз сущностей, извлечение событий<br/>date release: 2021<br/>last update: 2023                                   |
 |                                        | NEREL-bench                                     |https://huggingface.co/datasets/bond005/NEREL_bench| Русскоязычный бенчмарк для оценки LLM в задачах построения графа знаний<br/>date release: 2026<br/>last update: -                                                                                       |
 ## График скачиваний моделей
 ![График скачиваний моделей](assets/model_downloading_scatter.png)
+
+## График скачиваний моделей и бенчмарков
+![График скачиваний моделей и бенчмарков](assets/fig1_open_models_benchmarks.png)
+
+## График выхода закрытых моделей
+![График выхода закрытых моделей](assets/fig2_closed_models_timeline.png)
+
+## График выхода закрытых и открытых моделей
+![График выхода закрытых и открытых моделей](assets/fig3_open_closed_models_timeline.png)
+
 ## Источники данных
 
 Данные о дате публикации репозитория и количестве скачиваний за всё время были получены из следующих Hugging Face-репозиториев:
@@ -66,3 +76,4 @@
 9. Meno Tiny — https://huggingface.co/bond005/meno-tiny-0.1
 10. Vikhr 7B — https://huggingface.co/Vikhrmodels/Vikhr-7B-instruct_0.4
 11. Zero-Mistral 24B — https://huggingface.co/ZeroAgency/Zero-Mistral-24B
+
