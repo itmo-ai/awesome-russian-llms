@@ -49,6 +49,7 @@
 |                                        | RuBIN                                           |https://lrec2026.info/list-of-accepted-papers/| Бенчмарк для оценки культурно-специфичных знаний и понимания русского контекста у LLM<br/>date release: 2026<br/>last update: -                                                                         |
 |                                        | NEREL                                           |https://github.com/nerel-ds/nerel| Русскоязычный датасет для задач извлечения информации: распознавание вложенных именованныз сущностей, извлечение событий<br/>date release: 2021<br/>last update: 2023                                   |
 |                                        | NEREL-bench                                     |https://huggingface.co/datasets/bond005/NEREL_bench| Русскоязычный бенчмарк для оценки LLM в задачах построения графа знаний<br/>date release: 2026<br/>last update: -                                                                                       |
+| SBER                                   |1C Code Bench|https://habr.com/ru/companies/sberbank/articles/1040114/<br/>https://github.com/1cbench/bench| бенчмарк для оценки способности LLM писать код на 1C<br/>date release: 2026<br/>last update: -                                                                                                          |
 ## График скачиваний моделей
 ![График скачиваний моделей](assets/model_downloading_scatter.png)
 
