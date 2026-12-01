@@ -61,10 +61,7 @@ function renderMarkdown(md) {
     if (trimmed.startsWith("<picture>")) {
       const block = [];
       while (i < lines.length) {
-        // Keep the page strictly light-mode even when OS prefers dark scheme.
-        if (!lines[i].includes("prefers-color-scheme: dark")) {
-          block.push(lines[i]);
-        }
+        block.push(lines[i]);
         if (lines[i].includes("</picture>")) {
           i += 1;
           break;
@@ -160,6 +157,7 @@ async function init() {
     }
     const md = await res.text();
     container.innerHTML = renderMarkdown(md);
+    window.siteTheme.syncPictures();
 
     const h1 = container.querySelector("h1");
     if (h1) {
