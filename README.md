@@ -17,8 +17,29 @@ ITMO Open Source
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/models-timeline-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/models-timeline.svg">
-  <img alt="Подтверждённые даты выпуска основных поколений моделей: открытые веса отмечены кругом, закрытые — ромбом." src="assets/models-timeline.svg" width="100%">
+  <img alt="Релизы основных поколений моделей за последний представленный год, от новых к старым: открытые веса отмечены кругом, закрытые — ромбом." src="assets/models-timeline.svg" width="100%">
 </picture>
+
+На основном графике — релизы за последний представленный год, новые сверху. Ниже — вариант за 2025–2026 годы вместе и полная хронология с 2023 года.
+
+**2025–2026 годы вместе**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/models-timeline-2years-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/models-timeline-2years.svg">
+  <img alt="Релизы основных поколений моделей за 2025–2026 годы вместе, от новых к старым." src="assets/models-timeline-2years.svg" width="100%">
+</picture>
+
+<details>
+<summary>Полная хронология моделей — от новых к старым</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/models-timeline-full-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/models-timeline-full.svg">
+  <img alt="Полная хронология основных поколений моделей с 2023 года, от новых к старым." src="assets/models-timeline-full.svg" width="100%">
+</picture>
+
+</details>
 
 
 Рейтинги скачиваний отражают статистику выбранных канонических репозиториев Hugging Face, а не общую популярность моделей. На модель или набор выбран один репозиторий; скачивания форматов, квантизаций и зеркал не суммируются. Полнота на графиках — число записей с доступной статистикой относительно всех рассматриваемых записей соответствующей группы в каталоге, включая закрытые модели, анонсы и неподтверждённые соответствия. В рейтингах скачиваний каждая версия учитывается отдельно; ASR исключены. В хронологии показаны основные поколения семейств, в том числе несколько поколений из одной строки каталога: на поколение выбран один представитель.
