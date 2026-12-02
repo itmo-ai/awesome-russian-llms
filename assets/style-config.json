@@ -1,0 +1,38 @@
+{
+  "font": {
+    "family": "IBM Plex Sans",
+    "regular": "fonts/IBMPlexSans-Regular.ttf",
+    "semibold": "fonts/IBMPlexSans-SemiBold.ttf"
+  },
+  "charts": {
+    "font_size": 12
+  },
+  "themes": {
+    "light": {
+      "bg": "#ffffff",
+      "bg-subtle": "#f6f8fa",
+      "fg": "#24292f",
+      "muted": "#57606a",
+      "grid": "#d8dee4",
+      "blue": "#2166ac",
+      "green": "#177b67",
+      "orange": "#ba5524",
+      "selection": "rgba(33, 102, 172, 0.14)",
+      "link-line": "rgba(33, 102, 172, 0.3)",
+      "header-bg": "rgba(255, 255, 255, 0.96)"
+    },
+    "dark": {
+      "bg": "#0d1117",
+      "bg-subtle": "#161b22",
+      "fg": "#e6edf3",
+      "muted": "#a9b4c0",
+      "grid": "#30363d",
+      "blue": "#79b8ff",
+      "green": "#76d5bb",
+      "orange": "#ffb483",
+      "selection": "rgba(121, 184, 255, 0.2)",
+      "link-line": "rgba(121, 184, 255, 0.4)",
+      "header-bg": "rgba(13, 17, 23, 0.96)"
+    }
+  }
+}

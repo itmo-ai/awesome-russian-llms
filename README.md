@@ -10,7 +10,7 @@ ITMO Open Source
 Каталог включает разработки крупных технологических компаний,
 научных организаций, университетов и независимых разработчиков.
 
-**Последнее обновление каталога: ноябрь 2026 года.**
+**Последнее обновление каталога: декабрь 2026 года.**
 
 ## Общая хронология моделей
 
@@ -75,6 +75,7 @@ ITMO Open Source
 | Яндекс | [Yandex-8B-WMT26](https://huggingface.co/yandex/Yandex-8B-WMT26) | Да | — | Специализированная модель машинного перевода для WMT26 |
 | Т-Банк | [T-Lite 1.0](https://huggingface.co/t-tech/T-lite-it-1.0)<br/>[T-Pro 1.0](https://huggingface.co/t-tech/T-pro-it-1.0)<br/>[T-Pro 2.0](https://huggingface.co/t-tech/T-pro-it-2.0)<br/>[T-Lite 2.1](https://huggingface.co/t-tech/T-lite-it-2.1)<br/>[T-Pro 2.1](https://huggingface.co/t-tech/T-pro-it-2.1) | Да | [T-Lite и T-Pro 1.0 · выпуск](https://habr.com/ru/companies/tbank/articles/865582/)<br/>[T-Pro 2.0 · выпуск](https://habr.com/ru/companies/tbank/articles/928956/)<br/>[T-Lite и T-Pro 2.1 · выпуск](https://habr.com/ru/articles/979650/) | Семейство универсальных языковых моделей на основе открытых зарубежных моделей с адаптацией токенизации и улучшением качества работы на русском языке |
 | Т-Банк | [T-Search](https://huggingface.co/t-tech/T-Search) | Да | — | Специализированная агентная языковая модель для решения сложных многошаговых поисковых задач на русском и английском языках |
+| Т-Технологии | [T-Decision-1 (0.8B)](https://huggingface.co/t-tech/T-Decision-1-0.8B)<br/>[T-Decision-1 (2B)](https://huggingface.co/t-tech/T-Decision-1-2B)<br/>[T-Decision-1 (4B)](https://huggingface.co/t-tech/T-Decision-1-4B)<br/>[T-Decision-1 (9B)](https://huggingface.co/t-tech/T-Decision-1-9B)<br/>[T-Decision-1 (27B)](https://huggingface.co/t-tech/T-Decision-1-27B) | Да | [T-Decision-1 · описание и выпуск](https://huggingface.co/blog/t-tech/t-decision-1)<br/>[Семейство · HF](https://huggingface.co/collections/t-tech/t-decision-1) | Семейство мультимодальных моделей принятия решений на русском и английском языках: выбор варианта, ответы да/нет с вероятностями и оценки по заданной шкале. Версии 0.8B–9B основаны на Qwen3.5, 27B — на Qwen3.8; сохранён визуальный энкодер. Обучение на 10.24 млн примеров принятия решений. Apache-2.0, релиз 01.12.2026 |
 | MWS AI | [Cotype Nano (1.5B)](https://huggingface.co/MTSAIR/Cotype-Nano) | Да | — | Компактная языковая модель для генерации и анализа текстов |
 | MWS AI | [Cotype VL (32B)](https://mts.ai/tehnologii/mws-ai-vypustila-pervuju-multimodalnuju-model-dlya-raboty-s-izobrazheniyami-i-tekstom/) | Нет | [MWS Vision Bench · код](https://github.com/mts-ai/MWS-Vision-Bench) | Мультимодальная модель для обработки изображений и текста |
 | MWS AI | [Cotype Light 3 (9B)](https://mts.ai/tehnologii/mws-ai-vypustila-pervuju-multimodalnuju-model-cotype-dlya-postroeniya-ii-agentov/)<br/>[Cotype Pro 3 (27B)](https://mts.ai/tehnologii/mws-ai-vypustila-ii-model-cotype-pro-3-dlya-resheniya-mnogoshagovyh-agentskih-zadach/) | Нет | — | Семейство мультимодальных языковых моделей третьего поколения для корпоративных ассистентов и агентных систем |
