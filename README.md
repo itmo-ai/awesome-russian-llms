@@ -10,7 +10,7 @@ ITMO Open Source
 Каталог включает разработки крупных технологических компаний,
 научных организаций, университетов и независимых разработчиков.
 
-**Последнее обновление каталога: декабрь 2026 года.**
+**Последнее обновление каталога: 9 декабря 2026 года.**
 
 [Как обновить каталог и графики](HOWTOUPDATE.md)
 
@@ -90,6 +90,7 @@ ITMO Open Source
 | VK | [Diona](https://vk.company.ru/ru/press/releases/12155/) | Нет | — | Модель, интегрированная во внутренние продукты экосистемы и ИИ-платформу VK Tech |
 | VK | [RuModernBERT-small (35M)](https://huggingface.co/deepvk/RuModernBERT-small)<br/>[RuModernBERT-base (150M)](https://huggingface.co/deepvk/RuModernBERT-base) | Да | — | Русско-английские двунаправленные энкодеры ModernBERT, обученные также на коде; 35M и 150M параметров, контекст 8192, Masked LM. Apache-2.0; генерация диалога не является их назначением |
 | Wildberries & Russ (RWB) | [BerryLM-L (120B)](https://mera.a-ai.ru/ru/text/submits/15565)<br/>[BerryLM-XL (358B)](https://mera.a-ai.ru/ru/text/submits/16045)<br/>[BerryLM-v2 (30B)](https://mera.a-ai.ru/ru/text/submits/15842) | Нет | [BerryLM · статья RWB](https://habr.com/ru/companies/rwb/articles/1069148/) | Семейство языковых моделей для электронной коммерции, поиска и сравнения товаров, ассистентов покупателей и инструментов продавцов |
+| Wildberries & Russ (RWB) | [BerryLM-OS (18.3B-A3.2B)](https://huggingface.co/rwb-ai/BerryLM-OS) | Да | [BerryLM-OS · сообщение RWB в CNews](https://www.cnews.ru/news/line/2026-12-09_rwb_opublikovala_v_otkrytom) | Русско-английская гибридная MoE-модель: около 18,3 млрд общих и 3,2 млрд активных параметров, контекст 262144 токена. Поддерживает режим рассуждений и вызов инструментов; Apache-2.0. Веса в истории HF — 05.12.2026; сообщение о выпуске — 09.12.2026 |
 
 ### Академические организации, независимые разработчики и небольшие компании
 
