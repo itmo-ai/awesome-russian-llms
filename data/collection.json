@@ -1,0 +1,21 @@
+{
+  "collected_at_utc": "2026-12-09T19:53:00+00:00",
+  "collected_at_moscow": "2026-12-09T22:53:00+03:00",
+  "window": "HF rolling 30 days",
+  "python": "3.14.7",
+  "pandas": "3.1.1",
+  "matplotlib": "3.11.2",
+  "numpy": "2.5.5",
+  "requests": "2.34.2",
+  "catalog_sha256": "d4150a5811cfd51d57bedc4db2e58510462b93b1ba6d605d7ea18920a2ccc100",
+  "snapshot_sha256": "a66cdd61cd6dedeb705863c3973ddab45d62399b15fe4e8077e6124a9de867cc",
+  "releases_sha256": "a6b3ac524a3027f738a5781b156ff10f45edbefb2c43da2ea391204240423f3d",
+  "statuses": {
+    "ok": 129,
+    "unresolved": 16,
+    "closed": 14,
+    "http_401": 1,
+    "out_of_scope": 1,
+    "no_published_weights": 1
+  }
+}
