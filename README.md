@@ -10,7 +10,7 @@ ITMO Open Source
 Каталог включает разработки крупных технологических компаний,
 научных организаций, университетов и независимых разработчиков.
 
-**Последнее обновление каталога: 9 декабря 2026 года.**
+**Последнее обновление каталога: 15 декабря 2026 года.**
 
 [Как обновить каталог и графики](HOWTOUPDATE.md)
 
@@ -155,3 +155,4 @@ ITMO Open Source
 | LLM Arena | [LLM Arena](https://llmarena.ru/) | — | Краудсорсинговая платформа оценки языковых моделей на основе попарного сравнения ответов пользователями на русском языке |
 | Vikhr models / А. Николич | [ruArenahard / Russian LLM Leaderboard](https://huggingface.co/spaces/Vikhrmodels/arenahardlb) | [ruArenahard · описание](https://habr.com/ru/articles/840176/) | Бенчмарк на фиксированном наборе 500 русскоязычных запросов и его публичный лидерборд. Russian LLM Leaderboard — название того же HF Space; повторное упоминание объединено |
 | Евгений Шилов | [RuBench](https://huggingface.co/datasets/eugeneshilow/rubench) | [RuBench · код](https://github.com/eugeneshilow/rubench)<br/>[RuBench · статья](https://arxiv.org/abs/2607.06411) | Бенчмарк агентного программирования на уровне репозиториев с русскоязычными постановками задач<br/>Год выпуска: 2026 |
+| Яндекс | [BrowseComp-RU](https://huggingface.co/datasets/yandex/BrowseComp-RU) | [Статья Яндекса](https://habr.com/ru/companies/yandex/articles/1119812/)<br/>[Анонс в Telegram](https://t.me/itmo_opensource/23316) | Русскоязычный бенчмарк для оценки поисковых агентов на многошаговых задачах веб-поиска. Из 321 вопроса 202 связаны с российским контекстом.<br/>Год выпуска: 2026 |
